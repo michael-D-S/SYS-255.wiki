@@ -10,14 +10,14 @@ https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/
 
 **Logins For Future Labs:**
 
-`Admin Password: `@dmin$3cur3
+`Admin Password:` @dmin$3cur3
 
 `DSRM Password:` D0m@1nC0ntr0l
 
 `unprivileged user:` U$3r10g1n
 
 
-`New Info:`
+_New Info:_
 
 _**Server Manager:**_ Go to for all server setting/configuration
 
