@@ -13,3 +13,9 @@
 Client: 68
 
 Server:67
+
+**`Broadcast/Unicast:`**
+
+**Broadcast**: Everyone
+
+**Unicast:** One to on
