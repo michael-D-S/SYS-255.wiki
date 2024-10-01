@@ -72,9 +72,6 @@ WKS01:
 * Subnet mask to /24
 * Default gateway to 10.0.5.2
 * Preferred DNS server to 10.0.5.2
-------
-Local User Admin add:
-* https://github.com/michael-D-S/SYS-255/wiki/Lab-01-New-Local-user
 -----------------
 FW01 GUI Config:
 *You may have noticed that your Windows 10 system is not connected to the internet, so we will need to adjust our firewall (fw01) to make this happen.  Navigate to fw01's IP LAN IP address (bypass any certificate warning). Use the same password you used when logging into the PfSense console.
