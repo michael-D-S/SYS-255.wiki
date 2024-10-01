@@ -1,5 +1,5 @@
 Michael Sargent SYS-255-02, 9/14/2024 Lab03 ,Tech Journal:
-
+---------
 **`Overview:`**
 Within this lab, I downloaded and initialized the DHCP server and set it up to automatically assign addresses to Wks01 as well as set the lease time to be 1 hour.
 
