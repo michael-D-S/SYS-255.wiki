@@ -9,7 +9,7 @@ Basic set up of GPO's and adding of users: alice, bob, and charlie. along with a
 
 `Reference material:`
 
-https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit 
+ADD Notes: https://github.com/michael-D-S/SYS-255/wiki/ADD-Lab-Notes
 
 `Logins for future labs:`
 
