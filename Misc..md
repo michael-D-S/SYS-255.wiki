@@ -13,6 +13,7 @@
 5. Check the status of SSH
 
 -----
+# Setting a static IP address on CentOS
 
 1. login to the root account
 
