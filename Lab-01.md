@@ -1,7 +1,7 @@
 Michael Sargent
 SYS-255-02, 8/31/2024 
 -----
-Lab01 ,Tech Journal
+# Lab01 ,Tech Journal
 -----
 `Overview:`
 
@@ -23,9 +23,9 @@ To shorten a ping to 1 packet use the command:
 _**ping -n 1**_
 
 To limit the number of hops for a traceroute:
-_**tracert /h (Maximum # of Hops)**_
+_**tracert /h (Maximum #of Hops)**_
 ----
-#Lab Notes:
+# Lab Notes:
 ---------------
 * Select 1 to reassign Network Interfaces and follow the following steps:
 For due diligence, double check the MAC addresses to match what vSphere displays above. In this example, we cabled the WAN network adapter on 00:50:56:B3:65:C0 in vSphere, which matches em0 in PfSense. This is good as it means we cabled it correctly and PfSense sees the Network Adapter we want to use for WAN connectivity. The similar principle of matching MAC addresses applies to the LAN network adapter and its MAC address displaying in PfSense for em1. If these MAC addresses do not match, then effectively you have miscabled the VM, and thus no network connectivity until that is resolved.
