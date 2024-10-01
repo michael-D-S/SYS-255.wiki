@@ -1,5 +1,4 @@
 Lab Documentation:
-
 ------------
 * Cable ad01 to the LAN
 * Use default settings with the following exceptions
