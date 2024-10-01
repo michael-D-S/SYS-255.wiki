@@ -91,7 +91,7 @@ Skip over the wizard and leave the setting checked to override the DNS server on
 * Up to you. If you set it, then you need to remember it!
 
 ----
-# Notes:
+# Add Local Admin:
 
 ----
 * Look up lusrmgr.msc
