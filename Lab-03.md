@@ -7,7 +7,8 @@ Lab03 ,Tech Journal
 Within this lab I formatted/set up the basics of the DHCP machine. As well as added it to the DNS and created A and PRT records for it.
 
 **`Reference material:`**
-https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit 
+
+Lab 03 Notes: https://github.com/michael-D-S/SYS-255/wiki/Lab-03-Notes
 
 **`Logins for future labs:`**
 
