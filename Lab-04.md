@@ -7,7 +7,8 @@ Lab04 ,Tech Journal:
 Within this lab, I downloaded and initialized the DHCP server and set it up to automatically assign addresses to Wks01 as well as set the lease time to be 1 hour.
 
 **`Reference material:`**
-https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit
+
+See Canvas
 
 **`New commands:`**
 
