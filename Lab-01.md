@@ -9,7 +9,7 @@ Within this lab the goal was to configure the WAN and LAN connections on the fir
 
 `Reference material:`
 
-[https://docs.google.com/document/d/1yyG_zvFfP6X49IweSr5mIM9sXn7VkwgY-XvVkP7HH4o/edit#heading=h.gwj7xshtdw2j](Lab Instructions)
+Lab 01 Notes: https://github.com/michael-D-S/SYS-255/wiki/Lab-01-notes
 
 `Logins for future labs:`
 
