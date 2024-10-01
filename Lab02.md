@@ -1,7 +1,8 @@
 Michael Sargent
 SYS-255-02, 9/7/2024
+----
 Lab02 ,Tech Journal
-
+----
 `Overview:`
 Within this Lab the VM ad02 was formatted to be the Server for the workstations VM, including a DNS and ADDS. Also there where both admin and unprevailed user profiles made for all machines that where created in the Active directory to be access from any machine on the domain.
 
