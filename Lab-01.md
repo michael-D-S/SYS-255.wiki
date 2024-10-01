@@ -24,6 +24,7 @@ _**ping -n 1**_
 
 To limit the number of hops for a traceroute:
 _**tracert /h (Maximum  number of Hops)**_
+
 ----
 # Lab Notes:
 ---------------
