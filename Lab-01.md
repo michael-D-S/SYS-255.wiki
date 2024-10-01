@@ -10,7 +10,7 @@ Within this lab the goal was to configure the WAN and LAN connections on the fir
 
 `Logins for future labs:`
 
-Admin Login: **Cyb3rcur3**
+Admin Login: **@dm1n10g1n**
 
 pfsense admin: **refer to Canvas**
 
