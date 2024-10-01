@@ -1,7 +1,8 @@
 Michael Sargent
 SYS-255-02, 9/25/2024
+---
 ADD Lab ,Tech Journal
-
+---
 `Overview:`
 
 Basic set up of GPO's and adding of users: alice, bob, and charlie. along with a new group custom-desktop. I also set up OU's within my new domain of SYS255, with 3 OU's within it: Accounts, Computers, Groups.
