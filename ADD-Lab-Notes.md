@@ -1,4 +1,4 @@
-Lab Documentation:
+Lab Notes:
 -------
 * Open ad01
 * Open up Active Directory Users and Computers
