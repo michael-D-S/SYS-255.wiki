@@ -1,4 +1,4 @@
-Lab Documentation:
+Lab Notes:
 -------
 * Open dhcp01
 * Login with
