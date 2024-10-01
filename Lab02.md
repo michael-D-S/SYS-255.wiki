@@ -7,7 +7,8 @@ Lab02 ,Tech Journal
 Within this Lab the VM ad02 was formatted to be the Server for the workstations VM, including a DNS and ADDS. Also there where both admin and unprevailed user profiles made for all machines that where created in the Active directory to be access from any machine on the domain.
 
 `Reference material:`
-https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit
+
+Lab 02 Notes: https://github.com/michael-D-S/SYS-255/wiki/Lab-02-Notes
 
 **Logins For Future Labs:**
 
