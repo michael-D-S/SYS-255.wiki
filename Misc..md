@@ -44,6 +44,7 @@
 13. navigate to the quit option and press enter, this will bring you back to the command terminal.
 
 ---
+# Linux permissions
 
 Must be root or equivalent permission.
 
