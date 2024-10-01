@@ -29,7 +29,7 @@ q command followed by a specific command will tell you information on the specif
   * Username: root
   * Password: Ch@mpl@1n!22
 * Refer to Setting a static IP address on CentOS
- for the technical of how to set up this lab ([Static IP LAB](https://github.com/michael-D-S/SYS-255/wiki/Setting-a-static-IP-address-on-CentOS))
+ for the technical of how to set up this lab ([Static IP LAB](https://github.com/michael-D-S/SYS-255/wiki/Misc.#setting-a-static-ip-address-on-centos))
 * Add a new user
 * Add that user to the wheel group
 * test ping to: google.com, and your other machines.
