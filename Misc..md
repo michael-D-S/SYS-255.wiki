@@ -42,3 +42,29 @@
 12. navigate down to the back option and press enter
 
 13. navigate to the quit option and press enter, this will bring you back to the command terminal.
+
+---
+
+Must be root or equivalent permission.
+
+**`Create Users:`**
+useradd (User name)
+
+**`Create Groups:`**
+groupadd (name of group)
+
+**`Add Group members:`**
+usermod -aG (group) (user to be added)
+
+**`Adjust rwx directory permission:`**
+chmod u-rwx (director name)
+
+* -r =read
+* -w =write
+* -x =execute
+* g- for groups 
+* u- for users
+* o- for others
+
+**`Adjust rwx file permission:`**
+chmod ugo-rwx (file path)
