@@ -1,5 +1,6 @@
 -----
-# **`STEPS:`**
+# Securing SSH
+**`STEPS:`**
 
 1. `sudo nano /etc/ssh/sshd_config`
 
