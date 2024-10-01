@@ -1,4 +1,7 @@
-Michael Sargent SYS-255-02, 9/14/2024 Lab03 ,Tech Journal
+Michael Sargent 
+SYS-255-02, 9/14/2024 
+-----
+Lab03 ,Tech Journal
 -----
 **`Overview:`**
 Within this lab I formatted/set up the basics of the DHCP machine. As well as added it to the DNS and created A and PRT records for it.
