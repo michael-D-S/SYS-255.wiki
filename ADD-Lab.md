@@ -8,10 +8,6 @@ ADD Lab ,Tech Journal
 
 Basic set up of GPO's and adding of users: alice, bob, and charlie. along with a new group custom-desktop. I also set up OU's within my new domain of SYS255, with 3 OU's within it: Accounts, Computers, Groups.
 
-`Reference material:`
-
-ADD Notes: https://github.com/michael-D-S/SYS-255/wiki/ADD-Lab-Notes
-
 `Logins for future labs:`
 
 alice: Al1c310g1n
