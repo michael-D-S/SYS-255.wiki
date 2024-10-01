@@ -23,7 +23,7 @@ To shorten a ping to 1 packet use the command:
 _**ping -n 1**_
 
 To limit the number of hops for a traceroute:
-_**tracert /h (Maximum #of Hops)**_
+_**tracert /h (Maximum  number of Hops)**_
 ----
 # Lab Notes:
 ---------------
