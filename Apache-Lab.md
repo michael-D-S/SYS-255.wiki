@@ -15,7 +15,9 @@ Login: **@dm1n10g1n**
 # Lab Notes:
 ---------------
 Adding the Linux machine to the realm, 
-Use the command: sudo realm join --user=[your_username] [your_domain_name]
+
+Use the command: sudo realm join --user="user_name" domain_name
+
 Troubleshooting Steps Taken
 Checked Network Connectivity:
 
